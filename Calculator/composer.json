@@ -2,7 +2,8 @@
     "name": "ginopekkan/calculator",
     "autoload": {
         "psr-4": {
-            "Ginopekkan\\Calculator\\": "src/"
+            "Ginopekkan\\\\Calculator\\\\": "src/",
+            "Project_calculator\\\\": "src/"
         }
     },
     "authors": [
@@ -11,5 +12,8 @@
             "email": "9028733@student.zadkine.nl"
         }
     ],
-    "require": {}
+    "require": {},
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    }
 }
